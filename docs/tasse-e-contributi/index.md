@@ -16,9 +16,6 @@ In questa pagina vengono riportati gli importi e le modalità di pagamento delle
 - È possibile fare richiesta di esenzione ISEE tramite presentazione di certificato di invalidità
 - È possibile fare [richiesta di dilazione del pagamento della rata contributo di funzionamento](../assets/Richiesta dilazione contributo di funzionamento.docx){:target="_blank"}
 
-### Addizionali
-- [PagoPA](PagoPA.md)
-
 ### Tipologie di tasse
 - [Contributo onnicomprensivo annuale di funzionamento](contributo-onnicomprensivo-annuale-funzionamento.md)
 - [Tassa regionale ERDIS per il diritto allo studio universitario](tassa-regionale-ERDIS-il-diritto-allo-studio.md)

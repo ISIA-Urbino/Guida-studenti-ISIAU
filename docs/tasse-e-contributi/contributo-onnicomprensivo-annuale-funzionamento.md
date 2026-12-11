@@ -6,7 +6,9 @@ hide:
 
 Il contributo annuale onnicomprensivo di funzionamento è la tassa da versare per ogni anno di iscrizione, in corso o fuori corso, all’istituto.
 
-Il versamento del contributo avviene mediante bollettino di pagamento PagoPA, emesso all’indirizzo di posta elettronica fornito dallo studente durante la fase d’immatricolazione o iscrizione all’anno accademico.
+Il versamento del contributo avviene mediante bollettino di pagamento PagoPA, integrato nella procedura di immatricolazione o iscrizione agli anni accademici successivi e diviso in due rate, pagabili anche in un'unica soluzione.
+
+:material-arrow-right: [Agevolazioni ISEE](agevolazioni-ISEE.md)
 
 :material-arrow-right: [Rata agevolata](rata-agevolata.md)
 

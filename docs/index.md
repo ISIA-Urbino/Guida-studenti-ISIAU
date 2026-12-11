@@ -23,7 +23,6 @@ hide:
     - [Agevolazioni ISEE](tasse-e-contributi/agevolazioni-ISEE.md) 
     - [Borsa di studio ERDIS](tasse-e-contributi/borsa-di-studio-ERDIS.md) 
     - [Contributo onnicomprensivo annuale di funzionamento](tasse-e-contributi/contributo-onnicomprensivo-annuale-funzionamento.md) 
-    - [PagoPA](tasse-e-contributi/PagoPA.md) 
     - [Rata agevolata](tasse-e-contributi/rata-agevolata.md) 
     - [Tassa regionale ERDIS per il diritto allo studio universitario](tasse-e-contributi/tassa-regionale-ERDIS-il-diritto-allo-studio.md) 
 - [Certificati](certificati/index.md)
